@@ -1,4 +1,4 @@
-# 🌤️ Météo Data Platform
+# Météo Data Platform
 
 **Plateforme de données météorologiques | Data Engineering · Batch · Streaming · Analytics**
 
@@ -22,7 +22,7 @@ Projet de Data Engineering de bout en bout permettant de collecter les données 
 
 Le dashboard propose un filtre par ville, des indicateurs clés, des graphiques interactifs et une consultation des observations stockées dans PostgreSQL. Les captures correspondent à une exécution locale du projet ; le dashboard n'est pas hébergé publiquement.
 
-## 🎯 Objectifs du projet
+##  Objectifs du projet
 
 - Extraire des données depuis une **API REST** et manipuler des réponses **JSON**.
 - Construire un pipeline d'ingestion **batch** avec Python.
@@ -32,7 +32,7 @@ Le dashboard propose un filtre par ville, des indicateurs clés, des graphiques 
 - Réaliser des analyses SQL et les visualiser dans Streamlit.
 - Orchestrer les services locaux avec Docker Compose.
 
-## 🏗️ Architecture
+##  Architecture
 
 ```mermaid
 flowchart TD
@@ -55,7 +55,7 @@ flowchart TD
 
 > Le pipeline streaming fonctionne par publication d'événements successifs. La collecte périodique entièrement automatisée n'est pas encore mise en place.
 
-## 🛠️ Technologies
+## Technologies
 
 | Technologie | Utilisation |
 | --- | --- |
@@ -69,7 +69,7 @@ flowchart TD
 | Plotly | Visualisations interactives |
 | Streamlit | Interface web analytique |
 
-## 📁 Structure du dépôt
+## Structure du dépôt
 
 ```text
 meteo-data-platform/
@@ -95,7 +95,7 @@ meteo-data-platform/
 └── README.md
 ```
 
-## 🚀 Installation et exécution
+## Installation et exécution
 
 Les commandes suivantes sont destinées à **Windows PowerShell**, depuis le dossier du projet.
 
@@ -222,7 +222,7 @@ Cette commande conserve le volume PostgreSQL nommé. **Ne pas utiliser `docker c
 
 > **Limite actuelle :** Kafka n'a pas de volume persistant dédié dans cette configuration. Recréer son conteneur peut supprimer les messages et nécessiter de recréer le topic.
 
-## 🔐 Sécurité et limites
+## Sécurité et limites
 
 - Identifiants PostgreSQL lus depuis `.env`, ignoré par Git.
 - Exemple de configuration fourni dans `.env.example`.
@@ -231,7 +231,7 @@ Cette commande conserve le volume PostgreSQL nommé. **Ne pas utiliser `docker c
 - Le dashboard utilise une base PostgreSQL locale : les captures sont publiques, mais l'application n'est pas déployée en ligne.
 - Le projet illustre l'ETL et le streaming ; il ne constitue pas une infrastructure de production.
 
-## 🔭 Améliorations envisagées
+## Améliorations envisagées
 
 - Automatiser les collectes avec un ordonnanceur.
 - Ajouter des tests unitaires et des contrôles de qualité des données.
@@ -240,7 +240,7 @@ Cette commande conserve le volume PostgreSQL nommé. **Ne pas utiliser `docker c
 - Déployer PostgreSQL et Streamlit sur une infrastructure accessible à distance.
 - Enrichir le modèle de données et les indicateurs analytiques.
 
-## 📚 Contexte
+## Contexte
 
 Projet pratique de **Data Engineering**, conçu pour expérimenter les principes d'intégration de données, d'ETL, d'API REST, de traitement batch, de streaming et de visualisation analytique.
 
