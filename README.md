@@ -6,7 +6,7 @@ Projet de Data Engineering de bout en bout permettant de collecter les données 
 
 **Stack :** Python · Open-Meteo API · Apache Kafka · PostgreSQL 16 · Docker Compose · SQL · Pandas · Plotly · Streamlit
 
-## 📊 Aperçu du dashboard
+## Aperçu du dashboard
 
 ### Vue générale et évolution des températures
 
